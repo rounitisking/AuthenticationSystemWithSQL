@@ -1,0 +1,3 @@
+npx prisma db pull - ye command reverse engineering ki tarah hota hai iska matlab hota hai ki agar tumne neon maitable banayi ai tho uska structure vo prima mai code ki form mai likh dega 
+
+mration file ek sql instruction hoti hai jo prisma hamare liye likhta hai 
